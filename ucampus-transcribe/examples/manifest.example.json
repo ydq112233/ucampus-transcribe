@@ -1,0 +1,54 @@
+{
+  "course": "示例课程名（替换为你的目标课程，非必填）",
+  "tasks": [
+    {
+      "id": "TASK_EX1",
+      "unit": "Unit 2",
+      "section": "Taking in > Listening > While you listen",
+      "name": "Exercise 1",
+      "node_id": "<NODE_ID>",
+      "page_url": "https://ucontent.unipus.cn/_explorationpc_default/pc.html?cid=<CID>&courseResourceId=<RESOURCE_ID>#/course-v2:<COURSE_TOKEN>/courseware/<NODE_ID_A>/<NODE_ID_B>/<NODE_ID>",
+      "audios": [
+        {
+          "url": "https://ucontent.cdn.unipus.cn/edx/<COURSE_TOKEN>/resource/audio/<SHA1>_96k.mp3",
+          "role": "main"
+        }
+      ]
+    },
+    {
+      "id": "TASK_EX1_WORDS",
+      "unit": "Unit 2",
+      "section": "Taking in > Listening > While you listen",
+      "name": "Exercise 1 Vocabulary",
+      "audios": [
+        {
+          "url": "https://ucontent.cdn.unipus.cn/edx/<COURSE_TOKEN>/resource/audio/<SHA1_WORD_1>_96k.mp3",
+          "role": "word1"
+        },
+        {
+          "url": "https://ucontent.cdn.unipus.cn/edx/<COURSE_TOKEN>/resource/audio/<SHA1_WORD_2>_96k.mp3",
+          "role": "word2"
+        }
+      ]
+    },
+    {
+      "id": "TASK_VIEW1",
+      "unit": "Unit 2",
+      "section": "Taking in > Viewing > While you view",
+      "name": "Exercise 1 (video)",
+      "audios": [
+        {
+          "url": "https://ucontent.cdn.unipus.cn/edx/<COURSE_TOKEN>/resource/video/<SHA1>_720P.mp4",
+          "role": "main"
+        }
+      ]
+    },
+    {
+      "id": "TASK_PAGE_ONLY",
+      "unit": "Unit 3",
+      "section": "Further listening",
+      "name": "News report 1",
+      "page_url": "https://ucontent.unipus.cn/_explorationpc_default/pc.html?cid=<CID>#/course-v2:<COURSE_TOKEN>/courseware/<NODE_ID_A>/<NODE_ID_B>/<NODE_ID>"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+﻿# =====================================================================
+# ucampus-transcribe 依赖清单
+# =====================================================================
+#
+# 说明：本仓库分为两层环境，请勿混装。
+#
+#   第 1 层：主脚本 ucampus_audio_transcribe.py
+#           仅使用 Python 标准库（argparse / json / urllib / subprocess /
+#           concurrent.futures / pathlib 等），无需任何第三方包即可运行。
+#           要求 Python >= 3.8。
+#
+#   第 2 层：Whisper 后端 whisper/transcribe.py
+#           依赖 faster-whisper / ctranslate2 及其模型权重，体积大、
+#           与主脚本运行环境无关，必须**单独建虚拟环境安装**，
+#           详见本文件下半部分注释与 README 的"安装步骤"。
+#
+# =====================================================================
+# 可选增强：媒体音轨探测（PyAV）
+# ---------------------------------------------------------------------
+# 主脚本在转写前会用 PyAV 探测媒体是否含音频流、编码、采样率与时长，
+# 以便对"无音轨的视频"提前跳过而不是白跑一次转写。
+#   * 未安装 av：不阻断流程，脚本提示"跳过音轨探测"后照常转写；
+#   * 想跳过探测：运行脚本时加 --no-probe。
+# 若只处理 mp3 音频，可以不装本项。
+av>=11.0.0
+
+# =====================================================================
+# 以下为 Whisper 后端依赖，默认注释掉，请勿在主环境直接安装。
+# 单独安装方式（Windows 示例）：
+#   cd whisper
+#   python -m venv venv
+#   venv\Scripts\python.exe -m pip install faster-whisper
+# macOS / Linux：
+#   cd whisper && python3 -m venv venv && venv/bin/pip install faster-whisper
+# =====================================================================
+# faster-whisper>=1.0.0
+# ctranslate2>=4.0.0
+#
+# GPU（CUDA 12）推理还需在 Whisper 虚拟环境内补装运行库：
+# nvidia-cublas-cu12
+# nvidia-cudnn-cu12
+# 说明：whisper/transcribe.py 会自动把这些包的 bin 目录加入 DLL 搜索路径；
+#       无 GPU 或驱动不匹配时，脚本内部自动回退 CPU（int8），无需额外配置。
+# （内容由AI生成，仅供参考）
