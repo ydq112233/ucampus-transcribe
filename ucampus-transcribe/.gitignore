@@ -1,0 +1,48 @@
+# ---------------- 虚拟环境 ----------------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------------- Whisper 模型权重 ----------------
+models/
+*.pt
+*.bin
+*.ct2/
+
+# ---------------- 运行产物 ----------------
+audio/
+text/
+out/
+out_*/
+out*/
+output/
+downloads/
+index.json
+transcripts.md
+run.log
+*.log
+*.srt
+*.pure.txt
+
+# ---------------- 凭据：严禁提交 ----------------
+cookie.txt
+cookies.txt
+*.cookie
+.env
+.env.*
+
+# ---------------- Python ----------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---------------- 编辑器与系统 ----------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+archive/
